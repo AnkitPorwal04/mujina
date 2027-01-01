@@ -114,6 +114,27 @@ keep      | order_items.quantity            | small            | many
 keep      | itens.quantidade                | small            | many
 keep      | events.day                      | day partition    | many
 
+# German columns, with only invented values.
+hide      | mitarbeiter.gehalt              | number           | few: 1250, 2750
+hide      | mitarbeiter.gehalt              | small            | many
+hide      | mitarbeiter.gehälter            | number           | few: 1300, 2700
+hide      | mitarbeiter.gehaelter           | number           | few: 1300, 2700
+hide      | personen.geburtsdatum           | moment           | many
+hide      | kunden.telefonnummer            | small            | many
+hide      | kunden.postleitzahl             | small            | few: 1201, 1202
+hide      | konten.passwort                 | text             | few: bezahlt, offen
+hide      | kunden.vorname                  | text             | few: bezahlt, offen
+hide      | bestellungen.kommentar          | text             | few: bezahlt, offen
+keep      | bestellungen.zustand            | text             | few: bezahlt, storniert, offen
+keep      | produkte.kategorie              | text             | few: buecher, spielzeug
+keep      | bestellungen.zahlungsstatus     | text             | few: ausgeglichen, teilbezahlt
+keep      | bestellungen.ablauf             | text             | few: versandt, zugestellt
+keep      | bestellungen.priorität          | text             | few: normal, dringend
+keep      | bestellungen.prioritaet         | text             | few: normal, dringend
+hide      | bestellungen.zustand            | text             | few: 123456, 654321
+hide      | bestellungen.zustand            | text             | none
+hide      | kunden.steuernummer             | number           | few: 1000, 2000
+
 # French columns, with only invented values.
 hide      | employes.salaire               | number           | few: 1300, 2400
 hide      | employes.remuneration          | small            | many
