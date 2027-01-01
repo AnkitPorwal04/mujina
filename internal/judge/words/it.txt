@@ -1,0 +1,56 @@
+# Parole nei nomi delle colonne, in italiano.
+# CONTRIBUTING.md explains the sections. Write without accents.
+
+[person]
+cognome
+cognomi
+indirizzo
+indirizzi
+mittente
+destinatario
+dipendente
+utente
+commento
+annotazione
+recapito
+
+[secret]
+stipendio
+stipendi
+retribuzione
+reddito
+nascita
+data di nascita
+codice fiscale
+partita iva
+cellulare
+codice postale
+numero civico
+numero di carta
+conto bancario
+
+[label]
+stato
+categoria
+lingua
+valuta
+priorita
+livello
+
+[value]
+pagato
+pagata
+annullato
+annullata
+in attesa
+in lavorazione
+spedito
+spedita
+consegnato
+consegnata
+rimborsato
+rimborsata
+approvato
+approvata
+rifiutato
+rifiutata

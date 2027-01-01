@@ -132,3 +132,22 @@ keep      | articles.catégorie             | text             | few: livres, jo
 keep      | expeditions.etape              | text             | few: expédiée, annulée
 hide      | commandes.commentaire          | text             | few: payee, annulee
 hide      | commandes.statut               | text             | few: 123456, 654321
+
+# Italian columns, with only invented values.
+hide      | dipendenti.stipendio            | number           | few: 1250, 2750
+hide      | dipendenti.stipendio            | small            | many
+hide      | dipendenti.stipendi             | number           | few: 1300, 2700
+hide      | dipendenti.retribuzione         | small            | many
+hide      | persone.data_di_nascita         | moment           | many
+hide      | clienti.codice_fiscale          | number           | few: 1000, 2000
+hide      | clienti.cellulare               | small            | many
+hide      | clienti.codice_postale          | small            | few: 1201, 1202
+hide      | clienti.numero_civico           | small            | many
+hide      | clienti.cognome                 | text             | few: in attesa, attivo
+hide      | ordini.commento                 | text             | few: in attesa, attivo
+keep      | ordini.stato                    | text             | few: pagato, annullato, in attesa
+keep      | libri.lingua                    | text             | few: greco, turco
+keep      | ordini.esito                    | text             | few: spedito, consegnato
+keep      | ordini.priorità                 | text             | few: urgente, normale
+hide      | ordini.stato                    | text             | few: 123456, 654321
+hide      | ordini.stato                    | text             | none
